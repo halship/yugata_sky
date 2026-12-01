@@ -1,0 +1,28 @@
+# The URL the site will be built for
+base_url = "https://evening-ship.work"
+title = "ゆうがたスカイ"
+default_language = "ja"
+
+theme = "anemone"
+generate_feeds = true
+generate_sitemap = true
+
+taxonomies = [{ name = "tags", feed = true, paginate_by = 10 }]
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = false
+
+[markdown]
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[extra]
+header_nav = [
+    { path = "@/_index.md", key = "nav_home", name = "Home" },
+    { path = "@/about.md", key = "nav_about", name = "About" },
+    { path = "@/blog/_index.md", key = "nav_blog", name = "Blog" },
+]
